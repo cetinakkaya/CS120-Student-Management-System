@@ -1,0 +1,15 @@
+1,John,80
+2,Maya,95
+3,Emma,87
+4,Noah,72
+5,Zeynep,91
+6,Lucas,84
+7,Sofia,98
+8,Daniel,76
+9,Elif,89
+10,Ethan,65
+11,Olivia,93
+12,Arda,82
+13,Grace,100
+14,Omar,78
+15,Lily,86
